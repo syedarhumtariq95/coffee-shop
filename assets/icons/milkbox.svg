@@ -1,0 +1,21 @@
+
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Main Box -->
+  <path d="M60 70 L140 70 L140 160 L60 160 Z" fill="#C07A4A"/>
+
+  <!-- Top -->
+  <path d="M60 70 L85 45 L135 45 L140 70 Z" fill="#C07A4A"/>
+
+  <!-- Top Line Detail -->
+  <rect x="95" y="38" width="30" height="4" fill="#C07A4A"/>
+
+  <!-- White Wave -->
+  <path d="M60 115 
+           C80 95, 110 95, 140 80" 
+        fill="none" 
+        stroke="#FFFFFF" 
+        stroke-width="6" 
+        stroke-linecap="round"/>
+
+</svg>
